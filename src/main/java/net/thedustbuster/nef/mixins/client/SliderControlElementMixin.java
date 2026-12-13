@@ -63,7 +63,7 @@ public abstract class SliderControlElementMixin {
     method = "extractRenderState",
     at = @At("TAIL")
   )
-  private void drawInteractionOutline(GuiGraphicsExtractor guiGraphicsExtractor, int mouseX, int mouseY, float partialTick, CallbackInfo ci) {
+  private void drawInteractionOutline(GuiGraphicsExtractor guiGraphicsExtractor, CallbackInfo ci) {
     if (!option.isEnabled()) return;
     if (!self().isHovered()) return;
 
