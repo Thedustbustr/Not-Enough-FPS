@@ -66,7 +66,7 @@ public abstract class IntegerSliderOptionRowMixin {
     method = "renderControl",
     at = @At("TAIL")
   )
-  private void drawInteractionOutline(GuiGraphicsExtractor guiGraphicsExtractor, int mouseX, int mouseY, float partialTick, CallbackInfo ci) {
+  private void drawInteractionOutline(GuiGraphicsExtractor guiGraphicsExtractor, int mouseX, int mouseY, CallbackInfo ci) {
     if (!option.isEnabled()) return;
     if (!self().isHovered()) return;
 

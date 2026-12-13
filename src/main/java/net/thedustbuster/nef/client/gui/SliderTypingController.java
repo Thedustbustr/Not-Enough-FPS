@@ -6,7 +6,6 @@ import net.caffeinemc.mods.sodium.client.config.structure.IntegerOption;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.network.chat.Component;
-import net.minecraft.util.Mth;
 import net.thedustbuster.nef.adaptors.minecraft.text.TextBuffer;
 
 import java.util.Map;
@@ -94,7 +93,7 @@ public final class SliderTypingController {
 
     int value = Integer.parseInt(textBuffer.toString());
     SteppedValidator validator = option.getSteppedValidator();
-    value = Mth.clamp(value, validator.min(), validator.max());
+    value = Math.clamp(value, validator.min(), validator.max());
     option.modifyValue(value);
   }
 
